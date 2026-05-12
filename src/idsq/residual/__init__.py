@@ -1,0 +1,1 @@
+"""Residual / VQC heads (skeleton)."""

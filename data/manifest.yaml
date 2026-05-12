@@ -1,0 +1,41 @@
+version: "1.0"
+entries:
+  - id: nsl_kdd.KDDTrain+_20Percent
+    path: raw/nsl_kdd/KDDTrain+_20Percent.txt
+    sha256: 7ea86479faab5ca2190b7f18b4982fb058ce5bf2b46e0e1017d0d9ef90f9c16e
+  - id: nsl_kdd.KDDTrain+
+    path: raw/nsl_kdd/KDDTrain+.txt
+    sha256: 1b86d2f957b33082081bba410fe129b475efebcc13c9014c3f447c8271aadf95
+  - id: nsl_kdd.KDDTest+
+    path: raw/nsl_kdd/KDDTest+.txt
+    sha256: fa46b0935342616aa83b7c2578db355b6a7aaabbc492248172c7a1e8b7ab8f84
+  - id: unsw_nb15.training_set
+    path: raw/unsw_nb15/UNSW_NB15_training-set.csv
+    sha256: bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa
+  - id: unsw_nb15.testing_set
+    path: raw/unsw_nb15/UNSW_NB15_testing-set.csv
+    sha256: 734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559
+  - id: cicids_2017.MachineLearningCVE.Monday-WorkingHours
+    path: raw/cicids-2017/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv
+    sha256: 852c4beb34eda186f32561fa79df7a0747e92e1a6535b01270820dd9ffe17f34
+  - id: cicids_2017.MachineLearningCVE.Tuesday-WorkingHours
+    path: raw/cicids-2017/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv
+    sha256: 52b8692ae8c7d2ed04671fe2b98335693c0a92c7ab157d8c8b534d6523080851
+  - id: cicids_2017.MachineLearningCVE.Wednesday-workingHours
+    path: raw/cicids-2017/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv
+    sha256: 893c27dc968bf7a8adef1689f90be55ca4a4dc3088fb63d6ff247ac56856df2a
+  - id: cicids_2017.MachineLearningCVE.Thursday-Morning-WebAttacks
+    path: raw/cicids-2017/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+    sha256: d67066211fb1689c78406f1506f4c44704ecb92088353d5c96d96d6474eb819d
+  - id: cicids_2017.MachineLearningCVE.Thursday-Afternoon-Infilteration
+    path: raw/cicids-2017/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+    sha256: 6bcda3857c2504676034e3ea57762d38393cc734cb377a726bd5cb153961b1b5
+  - id: cicids_2017.MachineLearningCVE.Friday-Morning
+    path: raw/cicids-2017/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv
+    sha256: 53a41c24d570ea83b7ac55b2e94df94e7a8216aeb80a2af0246b6bc8bb543000
+  - id: cicids_2017.MachineLearningCVE.Friday-Afternoon-PortScan
+    path: raw/cicids-2017/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+    sha256: ca1824c51bfbb7b3c72290a11be04366ba8815878c6a1cc5c44cb1cee269e99b
+  - id: cicids_2017.MachineLearningCVE.Friday-Afternoon-DDos
+    path: raw/cicids-2017/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+    sha256: 6ff1580f5f81c0ae28a26f7631721018577f5f7c5e0feac28b795fcfe7b411ee

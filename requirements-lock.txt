@@ -1,0 +1,4 @@
+# Placeholder lockfile. Generate with: pip-compile pyproject.toml (or uv lock) when pinning versions.
+# Core stack (see pyproject.toml): numpy, pandas, scipy, scikit-learn, xgboost, torch,
+# matplotlib, joblib, pyarrow, pytest, pyyaml
+# Quantum (optional): qiskit + qiskit-aer OR pennylane

@@ -1,0 +1,73 @@
+"""Gating API."""
+
+from idsq.gates.hybrid import (
+    DEFAULT_LAMBDA_GRID,
+    HybridBetaLambdaSelection,
+    HybridCandidate,
+    HybridIDSFNGate,
+    HybridThresholdFit,
+    compute_anomaly_rank_pct_for_split,
+    export_hybrid_gate_artifact,
+    fit_hybrid_threshold,
+    hybrid_candidate_sort_key,
+    hybrid_gate_diagnostics,
+    hybrid_risk_scores,
+    select_hybrid_beta_lambda,
+)
+from idsq.gates.ids_fn import (
+    DEFAULT_BETA_GRID,
+    IDSFNGate,
+    IDSFNThresholdFit,
+    fit_ids_fn_threshold,
+    ids_fn_risk_scores,
+    low_margin_priority,
+    rank_pct_from_validation,
+)
+from idsq.gates.low_margin import (
+    DEFAULT_TARGET_RHOS,
+    LowMarginFit,
+    LowMarginGate,
+    apply_low_margin_gate,
+    fit_low_margin_gate,
+    fit_low_margin_gates,
+    linear_margins,
+)
+from idsq.gates.selection import (
+    BetaCandidate,
+    BetaSelection,
+    make_gated_predictions,
+    select_ids_fn_beta,
+)
+
+__all__ = [
+    "DEFAULT_BETA_GRID",
+    "DEFAULT_LAMBDA_GRID",
+    "DEFAULT_TARGET_RHOS",
+    "BetaCandidate",
+    "BetaSelection",
+    "HybridBetaLambdaSelection",
+    "HybridCandidate",
+    "HybridIDSFNGate",
+    "HybridThresholdFit",
+    "IDSFNGate",
+    "IDSFNThresholdFit",
+    "LowMarginFit",
+    "LowMarginGate",
+    "apply_low_margin_gate",
+    "compute_anomaly_rank_pct_for_split",
+    "export_hybrid_gate_artifact",
+    "fit_hybrid_threshold",
+    "fit_ids_fn_threshold",
+    "fit_low_margin_gate",
+    "fit_low_margin_gates",
+    "hybrid_candidate_sort_key",
+    "hybrid_gate_diagnostics",
+    "hybrid_risk_scores",
+    "ids_fn_risk_scores",
+    "linear_margins",
+    "low_margin_priority",
+    "make_gated_predictions",
+    "rank_pct_from_validation",
+    "select_hybrid_beta_lambda",
+    "select_ids_fn_beta",
+]

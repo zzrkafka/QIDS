@@ -1,0 +1,41 @@
+python scripts/run_experiment.py `
+  --phase phase1_data_encoder `
+  --phase phase2_linear `
+  --phase phase3_crossfit `
+  --phase phase4_landmarks `
+  --phase phase5_classical `
+  --phase phase5b_anomaly_safety `
+  --phase phase6_qlsh_pilot `
+  --phase phase7_qlsh_main `
+  --phase phase8_ablations `
+  --phase phase8b_hybrid_ablation `
+  --phase phase9_vqc `
+  --run-id nsl_kdd_run_011 `
+  --dataset nsl_kdd `
+  --seed 42 `
+  --dev
+
+
+python scripts/run_experiment.py `
+  --phase phase1_data_encoder `
+  --phase phase2_linear `
+  --phase phase3_crossfit `
+  --phase phase4_landmarks `
+  --phase phase5_classical `
+  --phase phase5b_anomaly_safety `
+  --phase phase6_qlsh_pilot `
+  --phase phase7_qlsh_main `
+  --phase phase8_ablations `
+  --phase phase8b_hybrid_ablation `
+  --phase phase9_vqc `
+  --run-id unsw_run_011 `
+  --dataset unsw_nb15 `
+  --seed 42 `
+  --dev
+
+python scripts/run_experiment.py `
+  --phase phase9_vqc `
+  --run-id unsw_run_011 `
+  --dataset unsw_nb15 `
+  --seed 42 `
+  --dev
